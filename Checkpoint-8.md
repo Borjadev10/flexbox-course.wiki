@@ -28,7 +28,9 @@
 
 ## * ¿Qué es una promesa en JS?
 
-![](https://somospnt.com/images/blog/cover/promises_optimizada.jpg width="400" height="790")
+<img src="https://somospnt.com/images/blog/cover/promises_optimizada.jpg " width="100" height="100">
+
+![](https://somospnt.com/images/blog/cover/promises_optimizada.jpg )
 
 ## * ¿Qué hacen async y await por nosotros?
 
