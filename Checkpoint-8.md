@@ -10,7 +10,7 @@
 
 ## * ¿Qué es una función de flecha?
 
-![](https://media.licdn.com/dms/image/C4E12AQEWsgS6AB3Rpw/article-cover_image-shrink_600_2000/0/1538963591165?e=2147483647&v=beta&t=3tfKfnozrWVal71ZCo4KH8PVcUo0ds51iuJYqKjTsNY)
+![](https://media.licdn.com/dms/image/C4E12AQEWsgS6AB3Rpw/article-cover_image-shrink_600_1000/0/1538963591165?e=2147483647&v=beta&t=3tfKfnozrWVal71ZCo4KH8PVcUo0ds51iuJYqKjTsNY)
 
 
 
@@ -28,10 +28,10 @@
 
 ## * ¿Qué es una promesa en JS?
 
-<img src="https://somospnt.com/images/blog/cover/promises_optimizada.jpg " width="100" height="100">
-
-![](https://somospnt.com/images/blog/cover/promises_optimizada.jpg )
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJRl2tSwpDQULhmMtIWnc1nmlUkVOZMxeRmg&s)
 
 ## * ¿Qué hacen async y await por nosotros?
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9iDs5MQyVnL406SdJQFpc9AFuyGW8uZi0k5g--hEC-_sUBCN5jy8wzulC1r4p4JzMN4U&usqp=CAU)
 
 
