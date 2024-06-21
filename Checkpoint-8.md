@@ -9,9 +9,7 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDOTYrMcUlUS34Ydr8CE5UfzFfyE29rny_Ng&s)
 
 ## * ¿Qué es una función de flecha?
-
-![](https://media.licdn.com/dms/image/C4E12AQEWsgS6AB3Rpw/article-cover_image-shrink_600_1000/0/1538963591165?e=2147483647&v=beta&t=3tfKfnozrWVal71ZCo4KH8PVcUo0ds51iuJYqKjTsNY)
-
+![](https://media.licdn.com/dms/image/C4E12AQEWsgS6AB3Rpw/article-cover_image-shrink_600_2000/0/1538963591165?e=2147483647&v=beta&t=3tfKfnozrWVal71ZCo4KH8PVcUo0ds51iuJYqKjTsNY)
 
 
 ## * ¿Qué es la deconstrucción de variables?
