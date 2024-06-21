@@ -1,18 +1,33 @@
+# Borja Gonzalvo Checkpoint8
 
-¿Qué tipo de bucles hay en JS?
 
-¿Cuáles son las diferencias entre const, let y var?
+## * ¿Qué tipo de bucles hay en JS?
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjsLSEOgN8wt9dnkAUbemWeQRksAaSOH8ysw&s)
 
-¿Qué es una función de flecha?
+## * ¿Cuáles son las diferencias entre const, let y var?
 
-¿Qué es la deconstrucción de variables?
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDOTYrMcUlUS34Ydr8CE5UfzFfyE29rny_Ng&s)
 
-¿Qué hace el operador de extensión en JS?
+## * ¿Qué es una función de flecha?
 
-¿Qué es la programación orientada a objetos?
+![](https://media.licdn.com/dms/image/C4E12AQEWsgS6AB3Rpw/article-cover_image-shrink_600_2000/0/1538963591165?e=2147483647&v=beta&t=3tfKfnozrWVal71ZCo4KH8PVcUo0ds51iuJYqKjTsNY)
 
-¿Qué es una promesa en JS?
 
-¿Qué hacen async y await por nosotros?
+
+## * ¿Qué es la deconstrucción de variables?
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS-KMyVe4R464rQ_cE9-2qMiaE3--ED2sesA&s)
+
+## * ¿Qué hace el operador de extensión en JS?
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZq_FDxj8jleGCeDXaWUdeuD1XGtvc2wG0Vg&s)
+
+## * ¿Qué es la programación orientada a objetos?
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKqKIyKa1Ut5Wcyx7662SkRJUnfL47DmI5zQ&s)
+
+## * ¿Qué es una promesa en JS?
+
+## * ¿Qué hacen async y await por nosotros?
 
 
