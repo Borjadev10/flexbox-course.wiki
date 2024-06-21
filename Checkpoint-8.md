@@ -2,7 +2,6 @@
 
 ***
 
-
 ## * ¿Qué tipo de bucles hay en JS?
 
 Un bucle (loop) es forma de hacer que la computadora haga la misma tarea muchas veces, pero con diferentes datos.
@@ -167,7 +166,121 @@ for (let amigo of amigos) {
 
 ## * ¿Cuáles son las diferencias entre const, let y var?
 
+`const`, `let`, y `var` son tres palabras que en JavaScript, usamos para declarar variables.
+Cada una de ellas tiene diferentes usos , ya que no todas son iguales, hay  diferencias importantes en cuanto a su alcance, comportamiento y características.
+
+Imagina las variables como caja para almacenar cosas, y con esto en mente, las difernecias entre ellas serian:
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDOTYrMcUlUS34Ydr8CE5UfzFfyE29rny_Ng&s)
+
+1. **`var` (Caja de toda la vida )**
+   - **USo**: En cualquier parte.
+   - **Comportamiento al usarlo antes de declararlo**: La caja está allí al principio pero puede estar vacía al abrirla.
+   - **Reutilización**: Puedes usar la misma caja muchas veces sin problemas.
+
+   ```javascript
+   var miCaja = "juguetes";
+   console.log(miCaja); // "juguetes"
+   ```
+
+2. **`let` (Caja nueva)**
+   - **Uso**: Solo donde la dejemos ubicada.
+   - **Comportamiento al usarlo antes de declararlo**: La caja está allí desde el principio pero no puedes abrirla hasta que la pongas en su lugar.
+   - **Reutilización**: No puedes poner otra caja nueva en el mismo lugar.
+
+   ```javascript
+   let miCajaNueva = "libros";
+   console.log(miCajaNueva); // "libros"
+   ```
+
+3. **`const` (Caja especial)**
+   - **Uso**: Igual que la caja nueva.
+   - **Comportamiento al usarlo antes de declararlo**: No puedes abrir la caja hasta que la pongas en su lugar.
+   - **Reutilización**: No puedes cambiar lo que hay dentro una vez que la llenas, pero puedes modificar el contenido de una caja más pequeña dentro de esta caja especial.
+
+   ```javascript
+   const miCajaEspecial = "peluches";
+   console.log(miCajaEspecial); // "peluches"
+   ```
+Ahora que sabemos el concepto de foma sencilla, pasemos a detallarlo :
+
+#### `var`
+
+- **Alcance (Scope)**:
+  - `var` tiene alcance de función o global.
+  - Si se declara dentro de una función, es local a esa función.
+  - Si se declara fuera de una función, es global.
+
+- **Hoisting**:
+  - Las variables declaradas con `var` se elevan (hoisting) al inicio de su contexto, pero no su valor de inicialización.
+  - Puedes usar una variable `var` antes de su declaración, pero su valor será `undefined`.
+
+- **Re-declaración**:
+  - Se pueden declarar múltiples veces dentro del mismo alcance sin errores.
+
+**Ejemplo**:
+```javascript
+function example() {
+  console.log(x); // undefined
+  var x = 10;
+  console.log(x); // 10
+}
+example();
+```
+
+#### `let`
+
+- **Alcance (Scope)**:
+  - `let` tiene alcance de bloque (bloque delimitado por `{}`).
+
+- **Hoisting**:
+  - Las variables declaradas con `let` se elevan al inicio del bloque, pero no se pueden usar antes de su declaración.
+  - Intentar usar una variable `let` antes de su declaración resulta en un `ReferenceError`.
+
+- **Re-declaración**:
+  - No se pueden declarar múltiples veces dentro del mismo bloque.
+
+**Ejemplo**:
+```javascript
+function example() {
+  // console.log(y); // ReferenceError: y is not defined
+  let y = 10;
+  console.log(y); // 10
+}
+example();
+```
+
+#### `const`
+
+- **Alcance (Scope)**:
+  - `const` tiene alcance de bloque, igual que `let`.
+
+- **Hoisting**:
+  - Las variables declaradas con `const` se elevan al inicio del bloque, pero no se pueden usar antes de su declaración.
+  - Intentar usar una variable `const` antes de su declaración resulta en un `ReferenceError`.
+
+- **Re-declaración y Asignación**:
+  - No se pueden declarar múltiples veces dentro del mismo bloque.
+  - Las variables declaradas con `const` deben ser inicializadas en el momento de su declaración.
+  - Una vez asignado un valor a una variable `const`, no se puede reasignar.
+
+- **Mutabilidad**:
+  - Aunque no se puede reasignar una variable `const`, los objetos y arrays asignados a una `const` pueden ser mutados (modificados internamente).
+
+**Ejemplo**:
+```javascript
+const z = 10;
+console.log(z); // 10
+// z = 20; // TypeError: Assignment to constant variable.
+
+const obj = { name: 'John' };
+obj.name = 'Jane'; // Esto es permitido
+console.log(obj.name); // 'Jane'
+```
+Estas diferencias son fundamentales para escribir código JavaScript eficiente y libre de errores relacionados con el alcance y la reasignación de variables.
+
+
+***
 
 ## * ¿Qué es una función de flecha?
 ![](https://media.licdn.com/dms/image/C4E12AQEWsgS6AB3Rpw/article-cover_image-shrink_600_2000/0/1538963591165?e=2147483647&v=beta&t=3tfKfnozrWVal71ZCo4KH8PVcUo0ds51iuJYqKjTsNY)
