@@ -358,7 +358,95 @@ console.log(dobles); // [2, 4, 6, 8, 10]
 ## * ¿Qué es la deconstrucción de variables?
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS-KMyVe4R464rQ_cE9-2qMiaE3--ED2sesA&s)
+### ¿Qué es la Desestructuración de Variables en JavaScript?
 
+La desestructuración de variables en JavaScript es una forma de extraer valores de arrays u objetos y asignarlos a variables de manera más concisa y legible. 
+Imagina que tienes una caja con varios compartimentos (un objeto) o una lista de cosas (un array) y quieres sacar algunos elementos específicos para usarlos. En lugar de sacar cada cosa una por una de manera manual, puedes hacerlo de una vez usando la desestructuración.
+
+### Desestructuración de Arrays
+
+En lugar de acceder a cada elemento de un array uno por uno, puedes extraer varios elementos al mismo tiempo.
+
+#### Sin Desestructuración
+
+```javascript
+let numeros = [1, 2, 3];
+let uno = numeros[0];
+let dos = numeros[1];
+let tres = numeros[2];
+
+console.log(uno, dos, tres); // 1 2 3
+```
+
+#### Con Desestructuración
+
+```javascript
+let numeros = [1, 2, 3];
+let [uno, dos, tres] = numeros;
+
+console.log(uno, dos, tres); // 1 2 3
+```
+
+### Desestructuración de Objetos
+
+Puedes extraer propiedades de un objeto de una manera más directa y clara.
+
+#### Sin Desestructuración
+
+```javascript
+let persona = { nombre: "Juan", edad: 30, ciudad: "Madrid" };
+let nombre = persona.nombre;
+let edad = persona.edad;
+let ciudad = persona.ciudad;
+
+console.log(nombre, edad, ciudad); // Juan 30 Madrid
+```
+
+#### Con Desestructuración
+
+```javascript
+let persona = { nombre: "Borja", edad: 43, ciudad: "Madrid" };
+let { nombre, edad, ciudad } = persona;
+
+console.log(nombre, edad, ciudad); // Borja 43 Madrid
+```
+
+### Ventajas de la Desestructuración
+
+1. **Código más limpio y legible**: La desestructuración hace que tu código sea más fácil de leer y entender.
+2. **Menos código repetitivo**: No necesitas escribir el nombre del array o del objeto varias veces.
+3. **Asignación rápida**: Puedes extraer múltiples valores o propiedades en una sola línea.
+
+### Desestructuración con Valores Predeterminados
+
+Puedes asignar valores predeterminados en caso de que el valor no exista en el array o el objeto.
+
+#### Ejemplo con Arrays
+
+```javascript
+let numeros = [1];
+let [uno, dos = 2, tres = 3] = numeros;
+
+console.log(uno, dos, tres); // 1 2 3
+```
+
+#### Ejemplo con Objetos
+
+```javascript
+let persona = { nombre: "Juan" };
+let { nombre, edad = 30, ciudad = "Desconocida" } = persona;
+
+console.log(nombre, edad, ciudad); // Juan 30 Desconocida
+```
+
+### Resumen
+
+- **Desestructuración de Arrays**: Permite extraer valores de un array en una sola línea.
+- **Desestructuración de Objetos**: Permite extraer propiedades de un objeto en una sola línea.
+- **Ventajas**: Hace el código más limpio, legible y menos repetitivo.
+- **Valores Predeterminados**: Puedes asignar valores predeterminados si los valores no existen.
+
+La desestructuración es una herramienta poderosa en JavaScript que simplifica la extracción de datos y hace tu código más eficiente y fácil de leer.
 
 ***
 
