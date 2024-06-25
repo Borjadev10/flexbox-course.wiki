@@ -655,9 +655,71 @@ descargarArchivo
 4. **`.then`**: Define lo que se debe hacer cuando la promesa se resuelve.
 5. **`.catch`**: Define lo que se debe hacer cuando la promesa se rechaza.
 
+### Estado de las Promesas
+
+Una promesa tiene tres estados:
+
+1. **Pendiente (Pending)**: El estado inicial, antes de que la operación asincrónica haya completado o fallado.
+2. **Cumplida (Fulfilled)**: La operación se completó con éxito y se tiene un valor resultante.
+3. **Rechazada (Rejected)**: La operación falló y se tiene un motivo o razón del fallo.
+
+### Encadenamiento de Promesas
+
+Las promesas se pueden encadenar, lo que permite manejar secuencias de operaciones asincrónicas de manera ordenada.
+
+#### Ejemplo de Encadenamiento
+
+```javascript
+miPromesa
+  .then(resultado => {
+    console.log(resultado); // "Operación exitosa"
+    return "Siguiente operación";
+  })
+  .then(resultado2 => {
+    console.log(resultado2); // "Siguiente operación"
+  })
+  .catch(error => {
+    console.error(error); // "Ocurrió un error"
+  });
+```
+
+### Métodos Útiles para Promesas
+
+- **`Promise.all`**: Espera a que todas las promesas en un array se cumplan y devuelve una nueva promesa con los resultados. Si alguna promesa se rechaza, se rechaza la promesa resultante.
+
+```javascript
+let promesa1 = Promise.resolve(3);
+let promesa2 = 42;
+let promesa3 = new Promise((resolve, reject) => {
+  setTimeout(resolve, 100, 'foo');
+});
+
+Promise.all([promesa1, promesa2, promesa3]).then(values => {
+  console.log(values); // [3, 42, "foo"]
+});
+```
+
+- **`Promise.race`**: Devuelve una promesa que se cumple o se rechaza tan pronto como una de las promesas en el array se cumpla o se rechace.
+
+```javascript
+let promesaA = new Promise((resolve, reject) => {
+  setTimeout(resolve, 500, 'uno');
+});
+
+let promesaB = new Promise((resolve, reject) => {
+  setTimeout(resolve, 100, 'dos');
+});
+
+Promise.race([promesaA, promesaB]).then(value => {
+  console.log(value); // "dos"
+});
+```
+
+
+ejecutarOperacion();
+```
 
 ***
-
 
 ## * ¿Qué hacen async y await por nosotros?
 
