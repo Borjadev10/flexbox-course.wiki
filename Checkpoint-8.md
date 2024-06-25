@@ -5,6 +5,7 @@
 ## * ¿Qué tipo de bucles hay en JS?
 
 Un bucle (loop) es forma de hacer que la computadora haga la misma tarea muchas veces, pero con diferentes datos.
+
 En JavaScript es una herramienta que nos permite repetir una serie de instrucciones varias veces sin tener que escribir el mismo código varias veces.
 utilizando bucles, podemos  hacer que nuestro código sea más eficiente y fácil de leer, evitando la repetición innecesaria de instrucciones.
 
