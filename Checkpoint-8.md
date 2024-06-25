@@ -170,9 +170,11 @@ for (let amigo of amigos) {
 `const`, `let`, y `var` son tres palabras que en JavaScript, usamos para declarar variables.
 Cada una de ellas tiene diferentes usos , ya que no todas son iguales, hay  diferencias importantes en cuanto a su alcance, comportamiento y características.
 
-Imagina las variables como caja para almacenar cosas, y con esto en mente, las difernecias entre ellas serian:
-
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDOTYrMcUlUS34Ydr8CE5UfzFfyE29rny_Ng&s)
+
+
+Imagina las variables como caja para almacenar cosas, y con esto en mente, las diferenecias entre ellas serian:
+
 
 1. **`var` (Caja de toda la vida )**
    - **USo**: En cualquier parte.
