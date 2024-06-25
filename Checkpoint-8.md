@@ -348,12 +348,8 @@ let dobles = numeros.map(numero => numero * 2);
 
 console.log(dobles); // [2, 4, 6, 8, 10]
 ```
-`
-
 
 ***
-
-
 
 ## * ¿Qué es la deconstrucción de variables?
 
@@ -453,7 +449,86 @@ La desestructuración es una herramienta poderosa en JavaScript que simplifica l
 
 ## * ¿Qué hace el operador de extensión en JS?
 
+Imagina que tienes un saco de caramelos, necesitras vaciar ese saco y extender todos los caramelos en una mesa, para que puedas verlos todos a la vez. Para poder hacer esa tarea , tenemos una herramienta en JavaScript que se llama **operador de extensión**.
+
+El operador de extensión (`...`) es una herramienta en JavaScript que te permite vaciar bolsas y cajas (listas y objetos) para combinar sus contenidos de manera sencilla y rápida. Es como extender todo lo que hay dentro para verlo o usarlo en un nuevo lugar.
+
+El operador de extensión se ve así: `...`
+
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZq_FDxj8jleGCeDXaWUdeuD1XGtvc2wG0Vg&s)
+
+### ¿Qué Puede Hacer el Operador de Extensión?
+
+#### 1. Extender Listas (Arrays)
+
+Imagina que tienes dos bolsas de caramelos y quieres combinarlas en una sola bolsa.
+
+**Sin el operador de extensión**:
+
+```javascript
+let bolsa1 = [1, 2, 3];
+let bolsa2 = [4, 5, 6];
+let bolsaCombinada = bolsa1.concat(bolsa2);
+
+console.log(bolsaCombinada); // [1, 2, 3, 4, 5, 6]
+```
+
+**Con el operador de extensión**:
+
+```javascript
+let bolsa1 = [1, 2, 3];
+let bolsa2 = [4, 5, 6];
+let bolsaCombinada = [...bolsa1, ...bolsa2];
+
+console.log(bolsaCombinada); // [1, 2, 3, 4, 5, 6]
+```
+
+Con `...bolsa1` y `...bolsa2`, estamos vaciando cada bolsa y poniendo todos los caramelos en una nueva bolsa.
+
+#### 2. Copiar Listas (Arrays)
+
+Si tienes una bolsa de caramelos y quieres hacer una copia exacta de esa bolsa:
+
+```javascript
+let bolsaOriginal = [1, 2, 3];
+let bolsaCopia = [...bolsaOriginal];
+
+console.log(bolsaCopia); // [1, 2, 3]
+```
+
+La `...` extiende todos los caramelos de la bolsa original a una nueva bolsa.
+
+#### 3. Extender Objetos
+
+Imagina que tienes dos cajas de juguetes y quieres combinarlas en una sola caja.
+
+**Sin el operador de extensión**:
+
+```javascript
+let caja1 = { a: 1, b: 2 };
+let caja2 = { c: 3, d: 4 };
+let cajaCombinada = Object.assign({}, caja1, caja2);
+
+console.log(cajaCombinada); // { a: 1, b: 2, c: 3, d: 4 }
+```
+
+**Con el operador de extensión**:
+
+```javascript
+let caja1 = { a: 1, b: 2 };
+let caja2 = { c: 3, d: 4 };
+let cajaCombinada = { ...caja1, ...caja2 };
+
+console.log(cajaCombinada); // { a: 1, b: 2, c: 3, d: 4 }
+```
+
+Con `...caja1` y `...caja2`, estamos vaciando cada caja y poniendo todos los juguetes en una nueva caja.
+
+### Resumen
+
+- **Listas (Arrays)**: Combinar, copiar y extender elementos de listas.
+- **Objetos**: Combinar y copiar propiedades de objetos.
 
 
 ***
