@@ -717,10 +717,6 @@ Promise.race([promesaA, promesaB]).then(value => {
 });
 ```
 
-
-ejecutarOperacion();
-```
-
 ***
 
 ## * ¿Qué hacen async y await por nosotros?
