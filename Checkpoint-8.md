@@ -358,8 +358,10 @@ console.log(dobles); // [2, 4, 6, 8, 10]
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS-KMyVe4R464rQ_cE9-2qMiaE3--ED2sesA&s)
 
-La desestructuración de variables en JavaScript es una forma de extraer valores de arrays u objetos y asignarlos a variables de manera más concisa y legible. 
+La deconstrucción de variables en JavaScript es una forma de extraer valores de arrays u objetos y asignarlos a variables de manera más concisa y legible. 
+
 Imagina que tienes una caja con varios compartimentos (un objeto) o una lista de cosas (un array) y quieres sacar algunos elementos específicos para usarlos. En lugar de sacar cada cosa una por una de manera manual, puedes hacerlo de una vez usando la desestructuración.
+
 
 ### Desestructuración de Arrays
 
