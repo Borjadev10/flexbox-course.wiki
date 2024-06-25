@@ -721,6 +721,123 @@ Promise.race([promesaA, promesaB]).then(value => {
 
 ## * ¿Qué hacen async y await por nosotros?
 
+`async` y `await` son dos palabras clave en JavaScript que se utilizan para trabajar con funciones asincrónicas de una manera más fácil y legible, permiten manejar promesas de una manera similar a la programación síncrona.
+
+
+#### `async`
+
+Cuando añades `async` antes de una función, esta función automáticamente devuelve una promesa. Podemos pensar en `async` como una manera de decir "esta función hará algo que tomará tiempo, pero no te preocupes, te avisaré cuando termine".
+
+```javascript
+async function miFuncion() {
+  return "Hola, Mundo!";
+}
+
+miFuncion().then(mensaje => console.log(mensaje)); // "Hola, Mundo!"
+```
+
+#### `await`
+
+`await` solo puede ser usado dentro de una función `async`. Lo que hace es pausar la ejecución de la función hasta que la promesa se resuelva (cumpla) o se rechace. Es como decir "espera aquí hasta que esto termine".
+
+```javascript
+async function miFuncion() {
+  let promesa = new Promise((resolve, reject) => {
+    setTimeout(() => resolve("¡Listo!"), 2000);
+  });
+
+  let resultado = await promesa;
+  console.log(resultado); // "¡Listo!" (después de 2 segundos)
+}
+
+miFuncion();
+```
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9iDs5MQyVnL406SdJQFpc9AFuyGW8uZi0k5g--hEC-_sUBCN5jy8wzulC1r4p4JzMN4U&usqp=CAU)
+
+#### Funciones `async`
+
+Una función declarada con `async` siempre devuelve una promesa. Si la función devuelve un valor, `async` lo envuelve en una promesa resuelta automáticamente. Si la función lanza una excepción o devuelve una promesa rechazada, la promesa devuelta por la función `async` será rechazada con ese motivo.
+
+```javascript
+async function miFuncion() {
+  return "Hola!";
+}
+
+miFuncion().then(valor => console.log(valor)); // "Hola!"
+```
+
+Equivalente a:
+
+```javascript
+function miFuncion() {
+  return Promise.resolve("Hola!");
+}
+
+miFuncion().then(valor => console.log(valor)); // "Hola!"
+```
+
+#### El Operador `await`
+
+`await` solo puede ser usado dentro de una función `async`. Se utiliza para esperar una promesa. `await` pausa la ejecución de la función `async` y espera a que la promesa se resuelva. Luego devuelve el valor resuelto. Si la promesa es rechazada, `await` lanza la excepción rechazada.
+
+```javascript
+async function miFuncion() {
+  let promesa = new Promise((resolve, reject) => {
+    setTimeout(() => resolve("¡Hecho!"), 2000);
+  });
+
+  let resultado = await promesa; // Espera 2 segundos
+  console.log(resultado); // "¡Hecho!"
+}
+
+miFuncion();
+```
+
+### Ejemplo Completo
+
+Supongamos que queremos obtener datos de una API. Sin `async`/`await`, usaríamos promesas y `.then`:
+
+```javascript
+function obtenerDatos() {
+  fetch('https://api.example.com/data')
+    .then(response => response.json())
+    .then(data => {
+      console.log(data);
+    })
+    .catch(error => {
+      console.error("Error:", error);
+    });
+}
+
+obtenerDatos();
+```
+
+Con `async`/`await`, el código es más legible y fácil de seguir:
+
+```javascript
+async function obtenerDatos() {
+  try {
+    let response = await fetch('https://api.example.com/data');
+    let data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.error("Error:", error);
+  }
+}
+
+obtenerDatos();
+```
+
+### Ventajas de Usar `async` y `await`
+
+1. **Legibilidad**: El código se parece más a la programación síncrona, lo que lo hace más fácil de leer y entender.
+2. **Manejo de Errores**: Puedes usar `try`/`catch` para manejar errores, lo que es más limpio que `.catch`.
+3. **Mantenimiento**: Con menos anidaciones y más claridad, el código es más fácil de mantener y modificar.
+
+***
+
+
+
 
 
