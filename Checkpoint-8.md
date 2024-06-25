@@ -535,12 +535,14 @@ Con `...caja1` y `...caja2`, estamos vaciando cada caja y poniendo todos los jug
 
 ## * ¿Qué es la programación orientada a objetos?
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKqKIyKa1Ut5Wcyx7662SkRJUnfL47DmI5zQ&s)
 La programación orientada a objetos facilita la organización y gestión del código, haciendo que sea más fácil de entender, reutilizar y mantener.
 
 Imagina que estás jugando con juguetes y cada juguete tiene sus propias características y cosas que puede hacer. Por ejemplo, tienes un coche de juguete que puede ser rojo, tener cuatro ruedas y puede moverse hacia adelante. También tienes una muñeca que puede ser rubia, tener un vestido azul y puede decir "hola".
 
 La programación orientada a objetos (POO) es un paradigma de programación basado en el concepto de "objetos". Estos objetos pueden contener datos, en forma de campos (a menudo conocidos como atributos o propiedades), y código, en forma de procedimientos (a menudo conocidos como métodos).
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKqKIyKa1Ut5Wcyx7662SkRJUnfL47DmI5zQ&s)
+
 
 En programación orientada a objetos (POO), creamos **objetos** que son como esos juguetes. Cada objeto tiene:
 
