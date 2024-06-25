@@ -536,17 +536,18 @@ Con `...caja1` y `...caja2`, estamos vaciando cada caja y poniendo todos los jug
 ## * ¿Qué es la programación orientada a objetos?
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKqKIyKa1Ut5Wcyx7662SkRJUnfL47DmI5zQ&s)
-
-### Explicación Sencilla
+La programación orientada a objetos facilita la organización y gestión del código, haciendo que sea más fácil de entender, reutilizar y mantener.
 
 Imagina que estás jugando con juguetes y cada juguete tiene sus propias características y cosas que puede hacer. Por ejemplo, tienes un coche de juguete que puede ser rojo, tener cuatro ruedas y puede moverse hacia adelante. También tienes una muñeca que puede ser rubia, tener un vestido azul y puede decir "hola".
+
+La programación orientada a objetos (POO) es un paradigma de programación basado en el concepto de "objetos". Estos objetos pueden contener datos, en forma de campos (a menudo conocidos como atributos o propiedades), y código, en forma de procedimientos (a menudo conocidos como métodos).
 
 En programación orientada a objetos (POO), creamos **objetos** que son como esos juguetes. Cada objeto tiene:
 
 1. **Propiedades** (características): Como el color del coche o el vestido de la muñeca.
 2. **Métodos** (acciones): Como moverse hacia adelante o decir "hola".
 
-### Un Ejemplo
+### Ejemplo
 
 #### Coche de Juguete
 
@@ -558,7 +559,6 @@ En programación orientada a objetos (POO), creamos **objetos** que son como eso
 - **Propiedades**: Color de pelo (rubio), color de vestido (azul).
 - **Métodos**: Decir "hola", caminar.
 
-### ¿Cómo se ve en Código?
 
 ```javascript
 // Crear un coche
@@ -587,59 +587,6 @@ console.log(muneca.colorPelo); // rubio
 muneca.decirHola(); // Hola
 ```
 
-### Explicación Más Compleja
-
-La programación orientada a objetos (POO) es un paradigma de programación basado en el concepto de "objetos". Estos objetos pueden contener datos, en forma de campos (a menudo conocidos como atributos o propiedades), y código, en forma de procedimientos (a menudo conocidos como métodos).
-
-#### Conceptos Clave en POO
-
-1. **Clases**: Son como planos o moldes para crear objetos. Definen las propiedades y métodos que los objetos creados a partir de la clase tendrán.
-2. **Objetos**: Son instancias de una clase. Cada objeto puede tener diferentes valores para sus propiedades.
-3. **Herencia**: Permite crear nuevas clases basadas en clases existentes, heredando sus propiedades y métodos.
-4. **Encapsulamiento**: Oculta los detalles internos de un objeto y solo expone lo necesario para su uso.
-5. **Polimorfismo**: Permite que los objetos de diferentes clases sean tratados como objetos de una clase común.
-
-### Ejemplo en Código
-
-#### Definiendo Clases
-
-```javascript
-// Definiendo la clase Coche
-class Coche {
-  constructor(color, ruedas) {
-    this.color = color;
-    this.ruedas = ruedas;
-  }
-
-  moverse() {
-    console.log('El coche se está moviendo');
-  }
-}
-
-// Definiendo la clase Muñeca
-class Muneca {
-  constructor(colorPelo, colorVestido) {
-    this.colorPelo = colorPelo;
-    this.colorVestido = colorVestido;
-  }
-
-  decirHola() {
-    console.log('Hola');
-  }
-}
-
-// Creando instancias (objetos) de las clases
-let miCoche = new Coche('rojo', 4);
-let miMuneca = new Muneca('rubio', 'azul');
-
-// Usando los objetos
-console.log(miCoche.color); // rojo
-miCoche.moverse(); // El coche se está moviendo
-
-console.log(miMuneca.colorPelo); // rubio
-miMuneca.decirHola(); // Hola
-```
-
 ### Resumen
 
 - **Clases**: Planos para crear objetos.
@@ -648,13 +595,65 @@ miMuneca.decirHola(); // Hola
 - **Encapsulamiento**: Oculta detalles internos y expone solo lo necesario.
 - **Polimorfismo**: Permite que los objetos de diferentes clases sean tratados de manera uniforme.
 
-La programación orientada a objetos facilita la organización y gestión del código, haciendo que sea más fácil de entender, reutilizar y mantener.
 ***
 
 
 ## * ¿Qué es una promesa en JS?
 
+
+Imagina que llamas a tu mejor amigo para pedirle un favor: comprar unas entradas para el cine. Tu amigo te dice que lo hará, pero no puede hacerlo de inmediato porque está ocupado. Te promete que lo hará más tarde. Esta es la idea básica detrás de una **promesa** en JavaScript.
+
+En JavaScript, una **promesa** es algo que representa un valor que puede estar disponible ahora, en el futuro, o nunca. Es una forma de manejar tareas asincrónicas (tareas que toman tiempo) sin bloquear el resto del código.
+
+Las promesas son útiles para manejar operaciones que toman tiempo, como descargas, lecturas de archivos o consultas a bases de datos, de una manera más limpia y manejable.
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJRl2tSwpDQULhmMtIWnc1nmlUkVOZMxeRmg&s)
+
+
+#### Ejemplo 
+
+Imagina que tienes que hacer una tarea que toma tiempo, como descargar un archivo de Internet.
+
+```javascript
+let descargarArchivo = new Promise((resolve, reject) => {
+  // Simulamos una descarga con un tiempo de espera
+  setTimeout(() => {
+    let exito = true; // Simulamos que la descarga fue exitosa
+    if (exito) {
+      resolve("Archivo descargado con éxito");
+    } else {
+      reject("Error al descargar el archivo");
+    }
+  }, 3000); // 3000 milisegundos = 3 segundos
+});
+```
+
+### ¿Qué Significan `resolve` y `reject`?
+
+- **`resolve`**: Se llama cuando la tarea se completa exitosamente. Es como decir "Sí, conseguí las entradas".
+- **`reject`**: Se llama cuando algo sale mal. Es como decir "No pude conseguir las entradas".
+
+### Usando una Promesa
+
+Para usar una promesa, puedes usar los métodos `.then` y `.catch`.
+
+```javascript
+descargarArchivo
+  .then(mensaje => {
+    console.log(mensaje); // Esto se ejecuta si la promesa se resuelve
+  })
+  .catch(error => {
+    console.log(error); // Esto se ejecuta si la promesa se rechaza
+  });
+```
+
+### Resumen
+
+1. **Promesa**: Representa una tarea que se completará en el futuro.
+2. **`resolve`**: Llama cuando la tarea se completa con éxito.
+3. **`reject`**: Llama cuando algo sale mal.
+4. **`.then`**: Define lo que se debe hacer cuando la promesa se resuelve.
+5. **`.catch`**: Define lo que se debe hacer cuando la promesa se rechaza.
 
 
 ***
